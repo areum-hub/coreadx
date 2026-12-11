@@ -1,0 +1,15 @@
+{
+  "name": "coreadx-studio",
+  "productName": "COREADX Studio",
+  "version": "2.0.0-rc.1",
+  "private": true,
+  "description": "Multi-Agent AI Engineering Platform",
+  "author": "COREADX",
+  "main": "main.cjs",
+  "devDependencies": {
+    "electron-builder": "26.18.1"
+  },
+  "scripts": {
+    "test": "node --test controller.test.cjs workspace.test.cjs"
+  }
+}

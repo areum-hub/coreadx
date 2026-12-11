@@ -1,0 +1,11 @@
+{
+  "name": "COREADX",
+  "version": "2.0.0-rc.1",
+  "category": "Multi-Agent AI Engineering Platform",
+  "runtime": {
+    "provider": "hermes",
+    "adapter": "cli"
+  },
+  "orchestrator": "adrian",
+  "approval_required": true
+}

@@ -1,0 +1,8 @@
+{
+  "mode": "compatibility",
+  "paused": false,
+  "allowed_providers": ["hermes", "openai", "ollama"],
+  "max_calls_per_job": 12,
+  "max_prompt_chars": 150000,
+  "max_output_chars": 200000
+}

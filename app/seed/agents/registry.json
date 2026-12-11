@@ -1,0 +1,44 @@
+[
+  {
+    "id": "adrian",
+    "name": "Adrian",
+    "role": "CEO & Agent Orchestrator",
+    "runtime_profile": "coreadx-adrian"
+  },
+  {
+    "id": "olivia",
+    "name": "Olivia",
+    "role": "Product Manager",
+    "runtime_profile": "coreadx-olivia"
+  },
+  {
+    "id": "chloe",
+    "name": "Chloe",
+    "role": "UX/UI Designer",
+    "runtime_profile": "coreadx-chloe"
+  },
+  {
+    "id": "daniel",
+    "name": "Daniel",
+    "role": "Engineering Lead",
+    "runtime_profile": "coreadx-daniel"
+  },
+  {
+    "id": "ethan",
+    "name": "Ethan",
+    "role": "AI Engineer",
+    "runtime_profile": "coreadx-ethan"
+  },
+  {
+    "id": "grace",
+    "name": "Grace",
+    "role": "QA Engineer",
+    "runtime_profile": "coreadx-grace"
+  },
+  {
+    "id": "ryan",
+    "name": "Ryan",
+    "role": "DevOps Engineer",
+    "runtime_profile": "coreadx-ryan"
+  }
+]
